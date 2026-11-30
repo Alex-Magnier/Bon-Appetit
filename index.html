@@ -18,7 +18,7 @@
           <!--Rename le href-->
           <li><a href="#menu-section">Menu</a></li>
           <!--Rename le href-->
-          <li><a href="#reserv-container">Reserver</a></li>
+          <li><a href="#form-container">Reserver</a></li>
           <!--Rename le href-->
         </ul>
       </nav>
@@ -202,6 +202,84 @@
                 cerises multicolores et bouquet d'herbes fraîches du jardin.
               </p>
             </div>
+          </div>
+        </div>
+      </div>
+      <div id="form-container">
+        <div class="content-form">
+          <div class="form-left">
+            <div class="content-form-title">
+              <h3>Réserver une table</h3>
+            </div>
+            <div class="content-form-p">
+              <p>
+                Une envie de partager un moment de convivialité ?<br />Réservez
+                votre table en quelques minutes.
+              </p>
+              <ul>
+                <li>Confirmation par E-mail ou SMS</li>
+                <li>Service : 12h - 14h | 19h - 22h</li>
+              </ul>
+            </div>
+          </div>
+          <div class="form">
+            <form action="" method="">
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Veuillez insérer votre nom"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Veuillez insérer votre e-mail"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="hour" class="text-center">Heure</label>
+                  <select id="hour" name="hour" required>
+                    <option value="" disabled selected></option>
+                    <option value="12">12h</option>
+                    <option value="12.30">12h30</option>
+                    <option value="13">13h</option>
+                    <option value="13.30">13h30</option>
+                    <option value="19">19h</option>
+                    <option value="19.30">19h30</option>
+                    <option value="20">20h</option>
+                    <option value="20.30">20h30</option>
+                    <option value="21">21h</option>
+                    <option value="21.30">21h30</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="number">Nombre de personnes</label>
+                  <select id="number" name="number" required>
+                    <option value="" disabled selected></option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit">Réserver</button>
+            </form>
           </div>
         </div>
       </div>
