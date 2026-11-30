@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Berkshire+Swash&display=swap");
+
 :root {
   --burgundy-color: #60242d;
   --white-color: #f6f1e7;
@@ -27,7 +29,7 @@ header {
   display: flex;
   align-items: center;
   padding: 1% 5%;
-  gap: 45%;
+  gap: 30%;
   z-index: 1000;
   position: sticky;
   top: 0;
@@ -48,7 +50,7 @@ header h1 {
 nav ul {
   display: flex;
   justify-content: space-between;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 70px;
 }
 
@@ -261,7 +263,7 @@ nav ul li a {
 }
 
 .content-form-title h3 {
-  font-size: 36;
+  font-size: 36px;
   font-weight: bold;
   margin-bottom: 30px;
 }
