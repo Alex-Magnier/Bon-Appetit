@@ -67,9 +67,7 @@ nav ul li a {
   display: flex;
   justify-content: space-between;
   padding: 0px 5%;
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-    url("assets/img/jason-leung-poI7DelFiVA-unsplash.webp");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../img/jason-leung-poI7DelFiVA-unsplash.webp");
   background-position: center;
   background-size: cover;
   height: 90vh;
