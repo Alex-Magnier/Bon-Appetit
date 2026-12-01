@@ -25,7 +25,6 @@ body {
   background-color: var(--white-color);
 }
 
-/* ================= HEADER ================= */
 header {
   background-color: var(--burgundy-color);
   display: flex;
@@ -67,7 +66,6 @@ nav ul li a {
   text-decoration: none;
 }
 
-/* ================= HERO / PRESENTATION ================= */
 #pres-container {
   display: flex;
   justify-content: space-between;
@@ -144,7 +142,6 @@ nav ul li a {
   border-radius: 20px;
 }
 
-/* ================= LE CHEF ================= */
 #chef-container {
   display: flex;
   align-items: center;
@@ -186,7 +183,6 @@ nav ul li a {
   gap: 20px;
 }
 
-/* ================= MENU & TEMOIGNAGES ================= */
 #menu-section,
 #testimonials-section {
   display: flex;
@@ -247,7 +243,6 @@ nav ul li a {
   font-family: var(--font-arial);
 }
 
-/* ================= FORMULAIRE RESERVATION ================= */
 #form-container {
   background-color: var(--white-color);
   display: flex;
@@ -367,7 +362,6 @@ nav ul li a {
   cursor: pointer;
 }
 
-/* ================= CARTES AVIS (TEMOIGNAGES) ================= */
 .card-advice {
   width: calc((80% - 4%) / 3);
   min-width: 20%;
@@ -409,7 +403,6 @@ nav ul li a {
   font-family: var(--font-arial);
 }
 
-/* ================= FOOTER ================= */
 footer {
   background-color: var(--burgundy-color);
   color: var(--white-color);
@@ -507,7 +500,6 @@ footer {
   text-decoration: underline;
 }
 
-/* ================= RESPONSIVE TABLETTE (<= 1024px) ================= */
 @media screen and (max-width: 1024px) {
   header {
     gap: 0;
@@ -559,7 +551,6 @@ footer {
   }
 }
 
-/* ================= RESPONSIVE MOBILE (<= 768px) ================= */
 @media screen and (max-width: 768px) {
   header {
     flex-direction: column;
