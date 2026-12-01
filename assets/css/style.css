@@ -202,6 +202,7 @@ nav ul li a {
   gap: 2%;
   row-gap: 50px;
   margin-bottom: 8%;
+  justify-content: center;
 }
 
 .card {
@@ -355,6 +356,47 @@ nav ul li a {
   border-radius: 18px;
   padding: 16px 65px;
   margin: 10px auto 0 auto;
+}
+
+.card-advice {
+  width: calc((80% - 4%) / 3);
+  min-width: 20%;
+  box-shadow: 0 5px 15px rgba(17, 17, 17, 0.4);
+  border-radius: 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 2% 2%;
+}
+
+.card-advice-img img {
+  width: 50%;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+.card-advice-content {
+  padding: 3% 2%;
+  gap: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-advice-content h3 {
+  font-size: 22px;
+  color: var(--burgundy-color);
+  font-weight: bold;
+}
+
+.date {
+  color: var(--burgundy-color);
+  font-size: 17px;
+}
+
+.card-content p {
+  font-size: 18px;
+  color: var(--black-color);
+  font-family: var(--font-arial);
 }
 
 @media screen and (max-width: 1024px) {
